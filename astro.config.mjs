@@ -6,13 +6,14 @@ import { defineConfig } from 'astro/config';
 
 import sanity from '@sanity/astro';
 import react from '@astrojs/react';
+import { LOCAL_NETWORK_CIDR, SITE_HOST, SITE_URL } from './site.config.mjs';
 
 // https://astro.build/config
 export default defineConfig({
     vite: {preview:{
-      allowedHosts: ['astro.ordotech.space', '10.0.0.0/24']
+      allowedHosts: [SITE_HOST, LOCAL_NETWORK_CIDR]
     }},
-    site: 'https://astro.ordotech.space',
+    site: SITE_URL,
     integrations: [mdx(), sitemap(), sanity({
          projectId: import.meta.env.VITE_SANITY_PROJECT_ID,
       dataset: 'production',

@@ -2,10 +2,11 @@
 import BaseHead from "../../components/BaseHead.astro";
 import Footer from "../../components/Footer.astro";
 import Header from "../../components/Header.astro";
+import { SERVER_ORIGIN, serviceDomain } from "../../../site.config.mjs";
 
 // src/pages/dashboard.astro
 
-const serverIp = "http://10.0.0.79";
+const serverIp = SERVER_ORIGIN;
 
 interface Service {
   name: string;
@@ -19,62 +20,62 @@ const services: Service[] = [
   {
     name: "Nginx Proxy Manager",
     localPort: 81,
-    domain: "npm.ordotech.space",
+    domain: serviceDomain("npm"),
     description: "Reverse Proxy Management",
   },
   {
     name: "Scrollkeeper",
     localPort: 7848,
-    domain: "scrollkeeper.ordotech.space",
+    domain: serviceDomain("scrollkeeper"),
     description: "A easy place to write texts",
   },
   {
     name: "PDF Tools",
     localPort: 3333,
-    domain: "pdftools.ordotech.space",
+    domain: serviceDomain("pdftools"),
     description: "PDF tools",
   },
   {
     name: "Debate AI",
     localPort: 3002,
-    domain: "debate-ai.ordotech.space",
+    domain: serviceDomain("debate-ai"),
     description: "Debate training with AI",
   },
   {
     name: "Astro Site",
     localPort: 4690,
-    domain: "astro.ordotech.space",
+    domain: serviceDomain("astro"),
     description: "Marcelo Blog",
   },
 
   {
     name: "Pi-hole",
     localPort: 80, // Standard web port
-    domain: "pihole.ordotech.space",
+    domain: serviceDomain("pihole"),
     description: "Network-wide Ad Blocking",
   },
   {
     name: "Appsmith",
     localPort: 85,
-    domain: "apps.ordotech.space",
+    domain: serviceDomain("apps"),
     description: "Low-code app builder",
   },
   {
     name: "LinguaCafe",
     localPort: 9191,
-    domain: "lingua.ordotech.space",
+    domain: serviceDomain("lingua"),
     description: "Language learning platform",
   },
   {
     name: "Abibliadigital",
     localPort: 3777,
-    domain: "bible.ordotech.space",
+    domain: serviceDomain("bible"),
     description: "Bible Application",
   },
   {
     name: "Logseq",
     localPort: 3010,
-    domain: "logseq.ordotech.space",
+    domain: serviceDomain("logseq"),
     description: "Knowledge base & notes",
   },
   {
@@ -86,62 +87,62 @@ const services: Service[] = [
   {
     name: "n8n",
     localPort: 5678,
-    domain: "automation.ordotech.space",
+    domain: serviceDomain("automation"),
     description: "Workflow automation",
   },
   {
     name: "Evolution API",
     localPort: 8080,
-    domain: "evolution.ordotech.space",
+    domain: serviceDomain("evolution"),
     description: "WhatsApp API",
   },
   {
     name: "qBittorrent",
     localPort: 8081,
-    domain: "qbittorrent.ordotech.space",
+    domain: serviceDomain("qbittorrent"),
     description: "Torrent client",
   },
   {
     name: "Deluge",
     localPort: 8112,
-    domain: "deluge.ordotech.space",
+    domain: serviceDomain("deluge"),
     description: "Torrent client (Backup)",
   },
   {
     name: "Jellyfin",
     localPort: 8096,
-    domain: "jellyfin.ordotech.space",
+    domain: serviceDomain("jellyfin"),
     description: "Media Server",
   },
   {
     name: "Sonarr",
     localPort: 8989,
-    domain: "sonarr.ordotech.space",
+    domain: serviceDomain("sonarr"),
     description: "TV Series Manager",
   },
   {
     name: "Radarr",
     localPort: 7878,
-    domain: "radarr.ordotech.space",
+    domain: serviceDomain("radarr"),
     description: "Movie Manager",
   },
   {
     name: "Ombi",
     localPort: 3579,
-    domain: "ombi.ordotech.space",
+    domain: serviceDomain("ombi"),
     description: "Media Request System",
   },
   {
     name: "Jackett",
     localPort: 9117,
-    domain: "jackett.ordotech.space",
+    domain: serviceDomain("jackett"),
     description: "Torrent Tracker API",
   },
   {
     name: "Coolify",
     // Port inferred from previous config/standard, container awk0... might be related
     localPort: 8000,
-    domain: "mydeploy.ordotech.space",
+    domain: serviceDomain("mydeploy"),
     description: "Self-hosting Platform",
   },
 ];
