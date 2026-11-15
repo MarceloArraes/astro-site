@@ -111,25 +111,25 @@ const services: Service[] = [
   {
     name: "Jellyfin",
     localPort: 8096,
-    domain: serviceDomain("jellyfin"),
+    domain: serviceDomain("videos"),
     description: "Media Server",
   },
   {
     name: "Sonarr",
     localPort: 8989,
-    domain: serviceDomain("sonarr"),
+    domain: serviceDomain("sonarrseries"),
     description: "TV Series Manager",
   },
   {
     name: "Radarr",
     localPort: 7878,
-    domain: serviceDomain("radarr"),
+    domain: serviceDomain("radarrmovies"),
     description: "Movie Manager",
   },
   {
     name: "Ombi",
     localPort: 3579,
-    domain: serviceDomain("ombi"),
+    domain: serviceDomain("requests"),
     description: "Media Request System",
   },
   {
