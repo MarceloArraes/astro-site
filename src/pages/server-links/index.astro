@@ -145,6 +145,12 @@ const services: Service[] = [
     domain: serviceDomain("mydeploy"),
     description: "Self-hosting Platform",
   },
+  {
+    name: "Hermes",
+    localPort: 8787,
+    // Internal-only: robot.mycodevault.space is DNS-only for now, so local access only
+    description: "AI assistant web UI",
+  },
 ];
 ---
 
