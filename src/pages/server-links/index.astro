@@ -139,6 +139,12 @@ const services: Service[] = [
     description: "Torrent Tracker API",
   },
   {
+    name: "Maintainerr",
+    localPort: 6246,
+    // No DNS/proxy entry configured, so local access only
+    description: "Automated media library cleanup",
+  },
+  {
     name: "Coolify",
     // Port inferred from previous config/standard, container awk0... might be related
     localPort: 8000,
